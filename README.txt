@@ -1,0 +1,1 @@
+Enhanced Amit portfolio. Added Toolkit, What I Bring, Soft Skills, Hobbies, MySQL, Figma and GitHub. Uses uploaded amit.jpeg. No Ethical Hacking course added.
